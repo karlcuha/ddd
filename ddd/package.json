@@ -1,0 +1,19 @@
+{
+  "name": "cbr-soap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Курсы валют ЦБ РФ через SOAP",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node CBR/server.js",
+    "client": "node CBR/client.js",
+    "demo": "node CBR/demo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "sax": "1.6.1"
+  }
+}
